@@ -1,0 +1,21 @@
+User-Agent: *
+Allow: /
+Allow: /about_us/
+Allow: /about_us/advantages
+Allow: /about_us/dagInfo
+Allow: /about_us/gallery
+Allow: /about_us/organizer-tour
+Allow: /about_us/reviews
+Allow: /blog/
+Allow: /blog/guides
+Allow: /contacts/
+Allow: /contacts/contact
+Allow: /contacts/questions
+Allow: /directions/
+Allow: /tours/
+Allow: /tours-block
+
+Disallow: /admin/
+Disallow: /blog/articles
+
+Sitemap: https://ar-tur05.ru/sitemap.xml
