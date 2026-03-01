@@ -123,7 +123,7 @@
                   <span class="social-arrow">→</span>
                 </a>
                 
-                <a href="https://www.instagram.com/ar_tur_travel?igsh=MXdyb3FwdGp5YTE3cw%3D%3D&utm_source=qr" target="_blank" class="social-link instagram">
+                <a href="https://www.instagram.com/ar_tur_travel" target="_blank" class="social-link instagram">
                   <div class="social-icon">
                     <img src="/svg/social/Instagram.svg" alt="Instagram">
                   </div>

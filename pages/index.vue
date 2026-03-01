@@ -17,28 +17,28 @@
 
     <section aria-labelledby="organizer-heading">
       <div class="container">
-        <app-block-header-mobile :to="'/tours-block'" :indent="20" title="Организатор туров" seeAll="Подробнее" seeAllLabel="Об организаторе"/>
+        <app-block-header-mobile :to="'/about_us/organizer-tour'" :indent="20" title="Организатор туров" seeAll="Подробнее" seeAllLabel="Об организаторе"/>
         <AppOrganizerTour />
       </div>
     </section>
     
     <section aria-labelledby="advantages-heading">
       <div class="container">
-        <app-block-header-mobile :to="'/tours-block'" :indent="20" title="Почему мы" seeAll="Подробнее" seeAllLabel="Все преимущества"/>
+        <app-block-header-mobile :to="'/about_us/advantages'" :indent="20" title="Почему мы" seeAll="Подробнее" seeAllLabel="Все преимущества"/>
         <AppAdvantages :indent="100" />
       </div>
     </section>
 
      <section aria-labelledby="habitation-heading">
       <div class="container">
-        <app-block-header-mobile :to="'/about_us/advantages'" :indent="20" title="Проживание"  seeAllLabel="Подробнее"/>
+        <app-block-header-mobile  :indent="20" title="Проживание" />
         <AppHabitation />
       </div>
     </section>
 
      <section aria-labelledby="included-heading">
       <div class="container">
-        <app-block-header-mobile :to="'/about_us/advantages'" :indent="20" title="Что включено" seeAllLabel="Подробнее"/>
+        <app-block-header-mobile  :indent="20" title="Что включено"/>
         <AppIncluded />
       </div>
     </section>
@@ -94,7 +94,7 @@ useSchemaOrg([
     sameAs: [
       'https://vk.com/artur_travel05',
       'https://t.me/+79285191771',
-      'https://www.instagram.com/ar_tur_travel?igsh=MXdyb3FwdGp5YTE3cw%3D%3D&utm_source=qr'
+      'https://www.instagram.com/ar_tur_travel'
     ],
     foundingDate: '2018',
     founder: {

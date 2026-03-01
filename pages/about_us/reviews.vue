@@ -41,8 +41,8 @@ useSchemaOrg([
     }
   }),
 
-  // Агрегированный рейтинг (будет заполнен данными из компонента)
-  defineSchema({
+  // Агрегированный рейтинг
+  defineWebPage({  // ✅ ИСПОЛЬЗУЕМ defineWebPage
     '@type': 'Product',
     '@id': 'https://ar-tur05.ru/#product',
     name: 'Туры по Дагестану от AR-TUR',

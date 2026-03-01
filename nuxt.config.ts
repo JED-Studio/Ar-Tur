@@ -13,7 +13,9 @@ export default defineNuxtConfig({
     },
   ],
 
- 
+   routeRules: {
+    '/_robots.txt': { redirect: '/robots.txt' }
+  },
 
   site: {
      url: 'https://ar-tur05.ru',
