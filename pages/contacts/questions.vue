@@ -1,16 +1,8 @@
 <template>
-  <transition
-    name="fade-slide"
-    mode="out-in"
-    appear
-    @before-enter="onBeforeEnter"
-    @after-enter="onAfterEnter"
-  >
     <div class="app-padding">
       <app-block-header-center title="Вопросы и ответы"/>
       <app-question/>
     </div>
-  </transition>
 </template>
 
 <script>

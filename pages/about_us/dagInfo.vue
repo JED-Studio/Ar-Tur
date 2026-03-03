@@ -1,16 +1,8 @@
 <template>
-  <transition
-    name="fade-slide"
-    mode="out-in"
-    appear
-    @before-enter="onBeforeEnter"
-    @after-enter="onAfterEnter"
-  >
     <div class="app-padding">
       <app-block-header-center title="Дагестан" subtitle="Полная информация о Дагестане для туристов"/>
       <Dagestan />
     </div>
-  </transition>
 </template>
 
 <script>

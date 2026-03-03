@@ -1,16 +1,8 @@
 <template>
-  <transition
-    name="fade-slide"
-    mode="out-in"
-    appear
-    @before-enter="onBeforeEnter"
-    @after-enter="onAfterEnter"
-  >
     <div class="app-padding">
       <app-block-header-center title="Контакты" subtitle="Свяжитесь с нами"/>
       <app-contact/>
     </div>
-  </transition>
 </template>
 
 <script setup>

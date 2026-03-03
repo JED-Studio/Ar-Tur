@@ -1,11 +1,4 @@
 <template>
-  <transition
-    name="fade-slide"
-    mode="out-in"
-    appear
-    @before-enter="onBeforeEnter"
-    @after-enter="onAfterEnter"
-  >
     <div class="app-padding">
       <app-block-header-center 
         title="Полезные гайды" 
@@ -13,7 +6,6 @@
       />
       <app-guide />
     </div>
-  </transition>
 </template>
 
 <script>

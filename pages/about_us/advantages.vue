@@ -1,17 +1,9 @@
 <template>
-     <transition
-    name="fade-slide"
-    mode="out-in"
-    appear
-    @before-enter="onBeforeEnter"
-    @after-enter="onAfterEnter"
-  >
     <div class="app-padding">
       <app-block-header-center title="Почему мы?" subtitle="Уникальные путешествия по Дагестану с максимальным комфортом и заботой"/>
       <app-advantages :indent="40"/>
       <app-advantages-footer />
     </div>
-  </transition>
 </template>
 
 

@@ -1,16 +1,8 @@
 <template>
-     <transition
-    name="fade-slide"
-    mode="out-in"
-    appear
-    @before-enter="onBeforeEnter"
-    @after-enter="onAfterEnter"
-  >
     <div class="app-padding">
       <app-block-header-center title="Фотогалерея"/>
       <app-gal :limit="100"/>
     </div>
-  </transition>
 </template>
 
 

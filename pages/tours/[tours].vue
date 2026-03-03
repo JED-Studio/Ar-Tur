@@ -1,16 +1,8 @@
-<template>
-       <transition
-    name="fade-slide"
-    mode="out-in"
-    appear
-    @before-enter="onBeforeEnter"
-    @after-enter="onAfterEnter"
-  >
+<template>    
     <div class="app-padding">
       <app-block-header-center title="Описание тура"/>
       <app-description-tour :tour="toursInfo" />
     </div>
-  </transition>
 </template>
 
 <script>
